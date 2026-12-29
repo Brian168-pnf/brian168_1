@@ -13,3 +13,5 @@
 | `hyperframes` | HTML·CSS·JavaScript 기반으로 영상을 제작·편집하는 오픈소스 AI 비디오 편집 프레임워크와 에이전트 스킬 | https://github.com/heygen-com/hyperframes | Apache-2.0 |
 | `gstack` | 코딩 에이전트용 명령 모음. 기획(`/office-hours`), 코드 리뷰(`/review`), PR 생성(`/gstack-ship`) 등을 지원 | https://github.com/garrytan/gstack | MIT |
 | `agency-agents` | 역할별 AI 전문 에이전트 모음. 엔지니어링, 마케팅, 디자인, 영업, 연구 등 직군별 에이전트 | https://github.com/msitarzewski/agency-agents | MIT |
+
+> 참고: `hyperframes`의 5MB 초과 `.mp4` 파일 29개(약 516MB — 테스트 출력물, 샘플·자산 동영상)는 GitHub 푸시 크기 제한으로 이 저장소에서 제외했습니다. 코드·문서·라이선스와 5MB 이하 파일은 그대로 들어 있습니다.
